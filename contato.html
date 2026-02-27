@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrilhaTech | Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+    <header>
+        <a href="index.html" class="brand"><span class="brand-icon">T</span> TrilhaTech</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="caminho.html">O Caminho</a></li>
+                <li><a href="conteudos.html">Módulos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+                <li><button id="theme-toggle">☀️ Claro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="reveal" style="text-align: center; margin-bottom: 3rem;">
+            <h1 style="font-size: 3rem;">Conecte-se com a Coordenação</h1>
+            <p style="font-size: 1.1rem;">Dúvidas, parcerias ou sugestões de novos módulos.</p>
+        </section>
+
+        <section style="max-width: 600px; margin: 0 auto;">
+            <form class="bento-card reveal delay-1" action="#" method="POST">
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-title);">Nome Completo</label>
+                    <input type="text" required style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(0,0,0,0.1); color: var(--text-title); font-family: inherit; font-size: 1rem; outline: none; transition: border-color 0.3s;">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-title);">E-mail Institucional</label>
+                    <input type="email" required style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(0,0,0,0.1); color: var(--text-title); font-family: inherit; font-size: 1rem; outline: none; transition: border-color 0.3s;">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-title);">Mensagem</label>
+                    <textarea rows="5" required style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(0,0,0,0.1); color: var(--text-title); font-family: inherit; font-size: 1rem; outline: none; resize: vertical; transition: border-color 0.3s;"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;">Enviar Transmissão</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+
+    <script>
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => input.style.borderColor = 'var(--primary)');
+            input.addEventListener('blur', () => input.style.borderColor = 'var(--border-color)');
+        });
+    </script>
+</body>
+</html>

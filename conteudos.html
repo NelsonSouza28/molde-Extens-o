@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrilhaTech | Módulos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+    <header>
+        <a href="index.html" class="brand"><span class="brand-icon">T</span> TrilhaTech</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="conteudos.html" class="active">Módulos</a></li>
+                <li><button id="theme-toggle">☀️ Claro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="reveal" style="margin-bottom: 4rem;">
+            <h1 style="font-size: 3rem;">Repositório Acadêmico</h1>
+            <p style="font-size: 1.1rem;">Acesse os laboratórios e materiais didáticos.</p>
+        </div>
+
+        <div class="bento-grid">
+            <article class="bento-card reveal">
+                <div>
+                    <span style="font-size: 2rem; margin-bottom: 1rem; display: block;">🧠</span>
+                    <h3>Fundamentos Lógicos</h3>
+                    <p style="margin-top: 0.5rem; font-size: 0.9rem;">Algoritmos, estruturas de repetição e arrays.</p>
+                </div>
+                <a href="#" style="color: var(--primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">Iniciar Módulo →</a>
+            </article>
+
+            <article class="bento-card reveal delay-1">
+                <div>
+                    <span style="font-size: 2rem; margin-bottom: 1rem; display: block;">🗄️</span>
+                    <h3>Bancos de Dados</h3>
+                    <p style="margin-top: 0.5rem; font-size: 0.9rem;">Modelagem relacional, SQL e diagramas de entidade.</p>
+                </div>
+                <a href="#" style="color: var(--primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">Iniciar Módulo →</a>
+            </article>
+
+            <article class="bento-card reveal delay-2" style="border-color: var(--primary);">
+                <div>
+                    <span style="font-size: 2rem; margin-bottom: 1rem; display: block;">🔐</span>
+                    <h3>Sistemas de Autenticação</h3>
+                    <p style="margin-top: 0.5rem; font-size: 0.9rem;">Criação de regras de segurança, controle de rotas e gestão de acessos de usuários em sistemas de alta escalabilidade.</p>
+                </div>
+                <a href="#" style="color: var(--primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">Laboratório Prático →</a>
+            </article>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
